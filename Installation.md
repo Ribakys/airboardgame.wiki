@@ -1,9 +1,11 @@
-## Installation instructions
+## Installation instructions in details
 
 This is the procedure to install AirBoarGame application from scratch for
 development purpose.
 You need a recent node version. You can (and should) use [nvm](https://github.com/nvm-sh/nvm)
 to initialize your environment.
+
+### Prerequiste
 
 ### Backend
 
